@@ -6,7 +6,7 @@
 
 A program that writes one line — the "your session has expired, please log in again" notice, rewritten as funny and as painful as possible — to `/output/entry.txt`.
 
-The line: your session died mid-sentence, so the login screen is now the only reader your best paragraph will ever have. The joke lands on its final words, takes a angle no stock help-desk gag reaches (the login screen as the paragraph's sole, illiterate audience), and stings exactly where it hurts: work lost to a login screen.
+The line: your session expired, and the condolence message you rewrote all night just became the one thing you never said. The joke lands on its final words, takes an angle no stock help-desk gag reaches (a condolence lost to a login screen — grief, not just work), and stings exactly where it hurts: a last chance to say something, gone to a login screen.
 
 ## Run it
 
